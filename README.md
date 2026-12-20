@@ -10,7 +10,9 @@ The implementation is available in both a Jupyter/Colab notebook and a Python sc
 
 ## Dataset
 
-The project uses the student performance dataset for the Portuguese course.
+The project uses the student performance dataset for the Portuguese course from the dataset: 
+Title: Student Performance Data Set by UCI
+link : https://www.kaggle.com/datasets/dskagglemt/student-performance-data-set
 
 The target variable is:
 
