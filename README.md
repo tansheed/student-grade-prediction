@@ -14,11 +14,18 @@ The project uses the **Student Performance** dataset distributed through KaggleH
 
 - Kaggle dataset: [`dskagglemt/student-performance-data-set`](https://www.kaggle.com/datasets/dskagglemt/student-performance-data-set)
 - Original dataset: [UCI Student Performance](https://archive.ics.uci.edu/dataset/320/student+performance)
-- Dataset selected for the reported experiment: `student-por.csv` (Portuguese course)
-- Number of records: **649**
-- Original columns: **33**
-- Model input features: **30**
-- Prediction target: `G3`, the final course grade
+
+### Dataset Selection
+
+The program allows users to choose between two datasets:
+
+| Option | Dataset | Records |
+|---|---|---:|
+| 0 | Portuguese (`student-por.csv`) | 649 |
+| 1 | Maths (`student-mat.csv`) | 395 |
+
+The user selects the dataset at runtime.
+The prediction target is `G3`, representing the final course grade.
 
 The notebook also contains a selection option for `student-mat.csv` (Maths), but the recorded outputs and results documented here are from the Portuguese dataset.
 
